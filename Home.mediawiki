@@ -1,6 +1,6 @@
 Even if a search on google with the keywords "DIY Nitrox Analyzer" gives a lot of results, I decided to create another one because it touch 3 areas I like and would appreciate to share my competencies with others (y.c. to recruiters):
 
-* 3D CAD software ([FreeCad](http://www.freecadweb.org/))
+* [[The Box]] 3D CAD software ([FreeCad](http://www.freecadweb.org/))
 * conception of an electronic circuit ([Eagle](http://www.cadsoftusa.com/))
 * C/C++ development ([Arduino](https://www.arduino.cc/en/Main/Software))
 
