@@ -29,4 +29,4 @@ There is advantages and inconvenients to use such kind of development boards but
 ![](https://github.com/sergio-alves/NitroxAnalyzer/blob/master/resources/firmware_measuring_nitrox.png?raw=true)
 
 ### Flowchart
-![](https://github.com/sergio-alves/NitroxAnalyzer/blob/master/resources/flowchart.svg)
+![](https://github.com/sergio-alves/NitroxAnalyzer/blob/master/resources/flowchart.png?raw=true)
