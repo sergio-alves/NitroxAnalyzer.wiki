@@ -12,12 +12,17 @@ There is advantages and inconvenients to use such kind of development boards but
   
 
 ## Screens
-[[File:../NitroxAnalyzer/blob/master/resources/firmware_splash_screen.png?raw=true | Splash Screen]]
+Well let's have a look at the future screens. 
 
-![Splash Screen](https://github.com/sergio-alves/NitroxAnalyzer/blob/master/resources/firmware_splash_screen.png?raw=true)
-![Idle Screen](https://github.com/sergio-alves/NitroxAnalyzer/blob/master/resources/firmware_idle_mode.png?raw=true)
-![Flow Detection And Calibration](https://github.com/sergio-alves/NitroxAnalyzer/blob/master/resources/firmware_flow_detection_and_calibration.png?raw=true)
-![Analyse results](https://github.com/sergio-alves/NitroxAnalyzer/blob/master/resources/firmware_measuring_nitrox.png?raw=true)
+* ![Splash Screen](https://github.com/sergio-alves/NitroxAnalyzer/blob/master/resources/firmware_splash_screen.png?raw=true)
+*The splash screen*
+* ![Idle Screen](https://github.com/sergio-alves/NitroxAnalyzer/blob/master/resources/firmware_idle_mode.png?raw=true) 
+*The Idle mode screen*
+* ![Flow Detection And Calibration](https://github.com/sergio-alves/NitroxAnalyzer/blob/master/resources/firmware_flow_detection_and_calibration.png?raw=true)
+*The flow detection an calibration screen*
+
+* ![Analyse results](https://github.com/sergio-alves/NitroxAnalyzer/blob/master/resources/firmware_measuring_nitrox.png?raw=true)
+*The results screen*
 
 ### Flowchart
 ![](https://github.com/sergio-alves/NitroxAnalyzer/blob/master/resources/flowchart.png?raw=true)
