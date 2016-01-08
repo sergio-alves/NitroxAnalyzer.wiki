@@ -3,6 +3,7 @@ Even if a search on google with the keywords "DIY Nitrox Analyzer" gives a lot o
 * [3D CAD modeling](The Box)
 * [Electronic circuit design and conception](The Electronics)
 * [C/C++ development](The Firmware)
+* [java Android development](The mobile application)
 
 Of course such kind of projet is not closed to topics above mentionned but needs a lot more skills (not exhaustive list : mechanics, chemistry (we will handle with 100% O2), pcb handling, soldering, etc.
 
@@ -16,6 +17,7 @@ Create an O2 analyzer below 100.- CHF, reliable and upgradable to an even more a
 
 ## Components
 
+### Version 0.1 (standalone with a display) --< **discontinued**
 * 1 x R17 Type O2 cell (in the first version with possibility to add a second R17 cell to have a much more reliable product.
 * Arduino Nano for the control
 * OLED display 128x64 pixels
@@ -24,5 +26,11 @@ Create an O2 analyzer below 100.- CHF, reliable and upgradable to an even more a
 ** 2 smd buttons
 ** 1 on/off interruptor
 
-** Work in progress **
+### Version 0.2 (standalone with a display) --< **current version**
+* 1 x R17 Type O2 cell (in the first version with possibility to add a second R17 cell to have a much more reliable product.
+* Arduino Nano for the control
+* 3D printed box
+* 1 BT Low power module
+* 1 24 bits ADC 
 
+** Work in progress **
