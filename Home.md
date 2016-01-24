@@ -11,21 +11,16 @@ Then Let's Go but before read carefully what follow.
 
 ## Disclaimer
 
-Every single byte of data of NitroxAnalyzer project is provided to you free and without any kind of warranty.
-
-Do not use it for real diving gas analysis, you risk you life doing so.
-
-Scuba diving with Enrich Air (Nitrox) must be done only by certified divers with certified gases, gas mix should only be tested with agreed gas analyzers by competent staff.
-
-Remember : Breathing a gas with an incorrect oxygen rate can lead to DEATH Remember : Breathing a gas with O2 ppo higher than 1.6 can lead to DEATH
-Every single byte of data of NitroxAnalyzer project is provided to you free and without any kind of garanty. 
+Every single byte of data of NitroxAnalyzer project is provided to you free and **without any kind of warranty**.
 
 Do not use it for real diving gas analysis, **you risk you life doing so**.
 
-Scuba diving with Enrich Air (Nitrox) must be done only with agreed gas and gas mix should only be tested with agreeded gas analysers by competent staff.
+Scuba diving with Enrich Air (Nitrox) must be done only by certified divers with certified gases, gas mix should only be tested with agreed gas analyzers by competent staff.
 
-Remember : **Breathing a gas with an incorrect oxygen rate can lead to DEATH** 
-Remember : **Breathing a gas with O2 ppo higher than 1.6 can lead to DEATH**
+Remember :
+ 
+* **Breathing a gas with an incorrect oxygen rate can lead to DEATH**
+* **Breathing a gas with O2 ppo higher than 1.6 can lead to DEATH**
 
 ## The Project
 
