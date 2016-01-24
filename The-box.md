@@ -11,5 +11,5 @@ It's composed of tree parts that are keep together using 10 M3(16mm  bolts), may
 
 I printed my box using a German RepRap 3D printer Model Protos V2 with ABS 3mm and with a printing temperature of 205 °C. Below the picture of the resulting printed box and the 3D model. 
 
+<img src="https://raw.githubusercontent.com/sergio-alves/NitroxAnalyzer/master/docs/images/20160121_203550.jpg" width=300/>
 <img src="https://raw.githubusercontent.com/sergio-alves/NitroxAnalyzer/master/docs/images/nitrox-analyzer.png" width=300 />
-<img src="https://raw.githubusercontent.com/sergio-alves/NitroxAnalyzer/master/docs/images/20160121_203550.jpg" />
