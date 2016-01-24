@@ -26,22 +26,16 @@ Remember :
 
 Create an O2 analyzer below 100.- CHF, reliable and upgradable to an even more accurate and reliable version that is easily reproductible by anyone having some DIY skills.
 
-## Components
+## Bill of material
 
-### Version 0.1 (standalone with a display) --< **discontinued**
-* 1 x R17 Type O2 cell (in the first version with possibility to add a second R17 cell to have a much more reliable product.
-* Arduino Nano for the control
-* OLED display 128x64 pixels
-* 3D printed box
-* Some PCB and discret components
-** 2 smd buttons
-** 1 on/off interruptor
-
-### Version 0.2 (standalone with a display) --< **current version**
-* 1 x R17 Type O2 cell (in the first version with possibility to add a second R17 cell to have a much more reliable product.
-* Arduino Nano for the control
-* 3D printed box
-* 1 BT Low power module
-* 1 24 bits ADC 
-
-** Work in progress **
+* 1 x R17 Type O2 cell
+* 1 x Arduino Nano for the control
+* 1 x 10 MHz resonator
+* 1 x BZX55
+* 1 x BA221
+* 2 x led (red or blue, green)
+* 1 x BT Low power module[An example](http://www.seeedstudio.com/wiki/Serial_port_bluetooth_module_(Master/Slave))
+* 1 x ADS1210 [24 bits analog to digital converter (ADC)](http://www.ti.com/product/ads1210)
+* 1 x on/off switch
+* some 1206 capacitors and resistors
+* 1 x 3D printed box
