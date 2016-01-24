@@ -1,15 +1,31 @@
-Even if a search on google with the keywords "DIY Nitrox Analyzer" gives a lot of results, I decided to create another one because it touch 3 areas I like and would appreciate to share my competencies with others (y.c. to recruiters):
+Even if a search on google with the keywords "DIY Nitrox Analyzer" gives a lot of results, I decided to create another one because it touch 4 areas I like and would appreciate to share my competencies with others (y.c. to recruiters):
 
 * [3D CAD modeling](The Box)
 * [Electronic circuit design and conception](The Electronics)
 * [C/C++ development](The Firmware)
-* [java Android development](The mobile application)
+* [java Android development](The mobile UI)
 
-Of course such kind of projet is not closed to topics above mentionned but needs a lot more skills (not exhaustive list : mechanics, chemistry (we will handle with 100% O2), pcb handling, soldering, etc.
+Of course such kind of projet is not closed to topics above mentionned but needs some more skills (not exhaustive : chemistry (we will handle with 100% O2), pcb handling, soldering, etc.
 
-I will try to be the most explicit possible providing explanations with graphs and or pictures, if something seems unclear or wrong just make me know. 
+Then Let's Go but before read carefully what follow.
 
-Then Let's Go
+## Disclaimer
+
+Every single byte of data of NitroxAnalyzer project is provided to you free and without any kind of warranty.
+
+Do not use it for real diving gas analysis, you risk you life doing so.
+
+Scuba diving with Enrich Air (Nitrox) must be done only by certified divers with certified gases, gas mix should only be tested with agreed gas analyzers by competent staff.
+
+Remember : Breathing a gas with an incorrect oxygen rate can lead to DEATH Remember : Breathing a gas with O2 ppo higher than 1.6 can lead to DEATH
+Every single byte of data of NitroxAnalyzer project is provided to you free and without any kind of garanty. 
+
+Do not use it for real diving gas analysis, **you risk you life doing so**.
+
+Scuba diving with Enrich Air (Nitrox) must be done only with agreed gas and gas mix should only be tested with agreeded gas analysers by competent staff.
+
+Remember : **Breathing a gas with an incorrect oxygen rate can lead to DEATH** 
+Remember : **Breathing a gas with O2 ppo higher than 1.6 can lead to DEATH**
 
 ## The Project
 
