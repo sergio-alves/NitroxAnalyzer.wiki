@@ -1,1 +1,1 @@
-All the stuff about analyzer's box.![Image](../../../tree/master/docs/images/box-bottom.png)
+All the stuff about analyzer's box.![Image](../../../master/docs/images/box-bottom.png)
